@@ -1,52 +1,3 @@
-<<<<<<< Updated upstream
-/* HELVETICA NEO-GROTESQUE STACK & VARIABLES */
-:root,
-[data-theme="dark"],
-body.dark-mode {
-    --raven-black: #09090B;
-    --surface-dark: #111115;
-    --surface-card: rgba(16, 16, 22, 0.72);
-    --powder-blue: #B8DFF0;
-    --poppy-red: #E61919;
-    --poppy-glow: rgba(230, 25, 25, 0.78);
-    --blue-glow: rgba(184, 223, 240, 0.55);
-
-    --bg-color: #070709;
-    --surface-color: rgba(16, 16, 22, 0.72);
-    --surface-alt: rgba(24, 24, 32, 0.75);
-    --text-main: #FFFFFF;
-    --text-muted: #B0C0CA;
-    --accent-color: #E61919;
-    --accent-secondary: #B8DFF0;
-    --border-color: rgba(184, 223, 240, 0.2);
-    --header-bg: rgba(7, 7, 9, 0.82);
-    --grid-dot: rgba(184, 223, 240, 0.09);
-    --radius-lg: 20px;
-    --radius-md: 14px;
-    --radius-pill: 999px;
-    --shadow-card: 0 16px 40px rgba(0, 0, 0, 0.6);
-}
-
-/* Light Mode Override (When toggled) */
-[data-theme="light"],
-body.light-mode {
-    --bg-color: #EAF4F9;
-    --surface-color: rgba(255, 255, 255, 0.82);
-    --surface-alt: rgba(214, 234, 244, 0.8);
-    --text-main: #09090B;
-    --text-muted: #45525B;
-    --accent-color: #E61919;
-    --accent-secondary: #09090B;
-    --poppy-glow: rgba(230, 25, 25, 0.35);
-    --blue-glow: rgba(90, 180, 230, 0.5);
-    --border-color: rgba(9, 9, 11, 0.14);
-    --header-bg: rgba(234, 244, 249, 0.85);
-    --grid-dot: rgba(9, 9, 11, 0.07);
-    --shadow-card: 0 12px 30px rgba(9, 9, 11, 0.08);
-}
-
-/* RESET & STRICT VIEWPORT LOCK (PREVENTS MOBILE LAYOUT SHIFT) */
-=======
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
 
 /* =========================================================
@@ -82,7 +33,6 @@ body.light-mode {
 /* =========================================================
    RESET & STRICT VIEWPORT LOCK (PREVENTS MOBILE SHIFT)
    ========================================================= */
->>>>>>> Stashed changes
 * {
     box-sizing: border-box;
     margin: 0;
@@ -98,27 +48,6 @@ html, body {
 }
 
 body {
-<<<<<<< Updated upstream
-    font-family: 'Helvetica Neue', Helvetica, 'Inter', Arial, sans-serif;
-    background-color: var(--bg-color);
-    background-image: 
-        radial-gradient(var(--grid-dot) 1px, transparent 1px),
-        radial-gradient(circle at 85% 12%, rgba(230, 25, 25, 0.38) 0%, transparent 45%),
-        radial-gradient(circle at 15% 55%, rgba(184, 223, 240, 0.25) 0%, transparent 50%),
-        radial-gradient(circle at 80% 88%, rgba(230, 25, 25, 0.32) 0%, transparent 45%);
-    background-size: 26px 26px, 100% 100%, 100% 100%, 100% 100%;
-    color: var(--text-main);
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-    position: relative;
-    min-height: 100vh;
-    transition: background-color 0.35s ease, color 0.35s ease;
-}
-
-/* =========================================================
-   HIGH-INTENSITY MOVING BACKGROUND GLOW ORBS
-   ========================================================= */
-=======
     font-family: var(--font-body);
     padding-top: 74px;
     background-color: var(--raven-black);
@@ -147,7 +76,6 @@ body {
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
->>>>>>> Stashed changes
 body::before,
 body::after {
     content: "";
@@ -158,55 +86,6 @@ body::after {
     will-change: transform;
 }
 
-<<<<<<< Updated upstream
-/* Intense Poppy Red Moving Core */
-body::before {
-    width: 480px;
-    height: 480px;
-    top: -5%;
-    right: -5%;
-    background: radial-gradient(circle, rgba(230, 25, 25, 0.85) 0%, rgba(255, 60, 30, 0.4) 45%, transparent 72%);
-    filter: blur(65px);
-    animation: driftRedOrb 7s ease-in-out infinite alternate;
-}
-
-/* Intense Powder Blue Moving Core */
-body::after {
-    width: 500px;
-    height: 500px;
-    bottom: -5%;
-    left: -5%;
-    background: radial-gradient(circle, rgba(184, 223, 240, 0.65) 0%, rgba(120, 195, 235, 0.28) 45%, transparent 72%);
-    filter: blur(70px);
-    animation: driftBlueOrb 9s ease-in-out infinite alternate;
-}
-
-@keyframes driftRedOrb {
-    0% {
-        transform: translate3d(0, 0, 0) scale(1);
-    }
-    50% {
-        transform: translate3d(-30vw, 32vh, 0) scale(1.25);
-    }
-    100% {
-        transform: translate3d(-10vw, 62vh, 0) scale(0.95);
-    }
-}
-
-@keyframes driftBlueOrb {
-    0% {
-        transform: translate3d(0, 0, 0) scale(1);
-    }
-    50% {
-        transform: translate3d(30vw, -35vh, 0) scale(1.22);
-    }
-    100% {
-        transform: translate3d(12vw, -60vh, 0) scale(0.95);
-    }
-}
-
-/* Keep all page content above the ambient background orbs */
-=======
 body::before {
     width: 520px;
     height: 520px;
@@ -239,7 +118,6 @@ body::after {
     100% { transform: translate3d(10vw, -58vh, 0) scale(0.95); }
 }
 
->>>>>>> Stashed changes
 main,
 section,
 footer {
@@ -248,15 +126,9 @@ footer {
 }
 
 h1, h2, h3, h4 {
-<<<<<<< Updated upstream
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-weight: 800;
-    line-height: 1.08;
-=======
     font-family: var(--font-display);
     font-weight: 800;
     line-height: 1.05;
->>>>>>> Stashed changes
     letter-spacing: -0.03em;
     text-transform: uppercase;
 }
@@ -271,12 +143,6 @@ img {
     display: block;
 }
 
-<<<<<<< Updated upstream
-/* STICKY FROSTED HEADER */
-header {
-    position: sticky;
-    top: 0;
-=======
 .mono-tag {
     font-family: var(--font-mono);
     font-size: 0.74rem;
@@ -309,19 +175,10 @@ header {
     top: 0;
     left: 0;
     width: 100%;
->>>>>>> Stashed changes
     z-index: 1000;
     display: flex;
     justify-content: space-between;
     align-items: center;
-<<<<<<< Updated upstream
-    padding: 16px 5%;
-    width: 100%;
-    background-color: var(--header-bg);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border-bottom: 1px solid var(--border-color);
-=======
     padding: 18px 5%;
     background-color: transparent;
     border-bottom: 1px solid var(--border-color);
@@ -332,7 +189,7 @@ header.scrolled {
     padding: 14px 5%;
 }
 
-/* Frosted glass on ::before so position: fixed sidebar anchors to viewport */
+/* Frosted glass sits on ::before so position: fixed sidebar anchors to viewport */
 header::before {
     content: "";
     position: absolute;
@@ -348,7 +205,6 @@ header::before {
     display: inline-flex;
     align-items: center;
     gap: 10px;
->>>>>>> Stashed changes
 }
 
 .logo h1 {
@@ -369,57 +225,33 @@ header::before {
     border-radius: 50%;
     background-color: var(--poppy-red);
     box-shadow: 0 0 12px var(--poppy-red);
-<<<<<<< Updated upstream
-    animation: dotPulse 2s ease-in-out infinite;
-}
-
-@keyframes dotPulse {
-    0%, 100% { transform: scale(1); opacity: 1; }
-    50% { transform: scale(1.4); opacity: 0.65; }
-=======
     animation: recPulse 2.2s ease-in-out infinite;
 }
 
 @keyframes recPulse {
     0%, 100% { transform: scale(1); opacity: 1; }
     50% { transform: scale(1.35); opacity: 0.55; }
->>>>>>> Stashed changes
 }
 
 .nav-container {
     display: flex;
     align-items: center;
-<<<<<<< Updated upstream
-    gap: 20px;
-=======
     gap: 18px;
->>>>>>> Stashed changes
 }
 
 .nav-links ul {
     display: flex;
     align-items: center;
-<<<<<<< Updated upstream
-    gap: 6px;
-=======
     gap: 4px;
->>>>>>> Stashed changes
     list-style: none;
 }
 
 .nav-links a {
-<<<<<<< Updated upstream
-    font-size: 0.8rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-=======
     font-family: var(--font-mono);
     font-size: 0.76rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.1em;
->>>>>>> Stashed changes
     color: var(--text-muted);
     padding: 8px 14px;
     border-radius: var(--radius-pill);
@@ -427,38 +259,12 @@ header::before {
     transition: all 0.25s ease;
 }
 
-<<<<<<< Updated upstream
-.nav-links a:hover {
-=======
 .nav-links a:hover,
 .nav-links a.active-link {
->>>>>>> Stashed changes
     color: var(--raven-black);
     background-color: var(--powder-blue);
 }
 
-<<<<<<< Updated upstream
-#theme-toggle {
-    font-family: inherit;
-    font-size: 0.76rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    padding: 8px 16px;
-    border-radius: var(--radius-pill);
-    border: 1px solid var(--border-color);
-    background-color: var(--surface-alt);
-    color: var(--powder-blue);
-    white-space: nowrap;
-    cursor: pointer;
-    transition: all 0.25s ease;
-}
-
-#theme-toggle:hover {
-    background-color: var(--poppy-red);
-    color: #FFFFFF;
-    border-color: var(--poppy-red);
-=======
 .nav-cta {
     font-family: var(--font-mono);
     font-size: 0.74rem;
@@ -477,7 +283,6 @@ header::before {
 .nav-cta:hover {
     transform: translateY(-1px);
     box-shadow: 0 10px 26px rgba(230, 25, 25, 0.55);
->>>>>>> Stashed changes
 }
 
 .hamburger,
@@ -486,13 +291,9 @@ header::before {
     display: none;
 }
 
-<<<<<<< Updated upstream
-/* BUTTONS */
-=======
 /* =========================================================
    BUTTONS
    ========================================================= */
->>>>>>> Stashed changes
 .btn-primary,
 .btn-secondary {
     display: inline-flex;
@@ -500,21 +301,12 @@ header::before {
     justify-content: center;
     align-self: flex-start;
     width: fit-content;
-<<<<<<< Updated upstream
-    font-family: inherit;
-    font-size: 0.85rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    padding: 13px 28px;
-=======
     font-family: var(--font-mono);
     font-size: 0.78rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     padding: 13px 26px;
->>>>>>> Stashed changes
     border-radius: var(--radius-pill);
     cursor: pointer;
     transition: all 0.25s ease;
@@ -524,25 +316,12 @@ header::before {
     background-color: var(--poppy-red);
     color: #FFFFFF;
     border: 1px solid var(--poppy-red);
-<<<<<<< Updated upstream
-    box-shadow: 0 8px 24px rgba(230, 25, 25, 0.45);
-=======
     box-shadow: 0 10px 28px rgba(230, 25, 25, 0.42);
->>>>>>> Stashed changes
 }
 
 .btn-primary:hover {
     transform: translateY(-2px);
     background-color: #ff2626;
-<<<<<<< Updated upstream
-    box-shadow: 0 12px 30px rgba(230, 25, 25, 0.7);
-}
-
-.btn-secondary {
-    background-color: rgba(184, 223, 240, 0.1);
-    color: var(--powder-blue);
-    border: 1px solid rgba(184, 223, 240, 0.4);
-=======
     box-shadow: 0 14px 34px rgba(230, 25, 25, 0.65);
 }
 
@@ -551,7 +330,6 @@ header::before {
     color: var(--powder-blue);
     border: 1px solid rgba(184, 223, 240, 0.35);
     backdrop-filter: blur(8px);
->>>>>>> Stashed changes
 }
 
 .btn-secondary:hover {
@@ -562,38 +340,6 @@ header::before {
 }
 
 /* =========================================================
-<<<<<<< Updated upstream
-   HERO SECTION WITH FAST ANIMATED PLASMA GLOW
-   ========================================================= */
-.hero {
-    max-width: 1200px;
-    margin: 28px auto 20px;
-    padding: 105px 5%;
-    border-radius: var(--radius-lg);
-    border: 1px solid rgba(230, 25, 25, 0.35);
-    background-color: rgba(12, 12, 16, 0.72);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    box-shadow: var(--shadow-card), 0 0 55px rgba(230, 25, 25, 0.22);
-    text-align: left;
-    position: relative;
-    overflow: hidden;
-}
-
-.hero::before {
-    content: "";
-    position: absolute;
-    width: 480px;
-    height: 480px;
-    top: -30%;
-    right: -10%;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(230, 25, 25, 0.85) 0%, rgba(255, 70, 35, 0.4) 45%, transparent 70%);
-    filter: blur(42px);
-    z-index: 0;
-    pointer-events: none;
-    animation: heroGlowRed 5.5s ease-in-out infinite alternate;
-=======
    CINEMATIC VIEWFINDER HERO SECTION
    ========================================================= */
 .hero {
@@ -612,7 +358,6 @@ header::before {
     justify-content: space-between;
 }
 
-/* Full-bleed background visual inside hero */
 .hero-bg-media {
     position: absolute;
     inset: 0;
@@ -632,7 +377,6 @@ header::before {
     100% { transform: scale(1.12); }
 }
 
-/* Editorial Dark Vignette + Subtle Moving Plasma Light */
 .hero::before {
     content: "";
     position: absolute;
@@ -642,24 +386,11 @@ header::before {
         linear-gradient(to top, rgba(7, 7, 9, 0.9) 0%, transparent 45%);
     z-index: 1;
     pointer-events: none;
->>>>>>> Stashed changes
 }
 
 .hero::after {
     content: "";
     position: absolute;
-<<<<<<< Updated upstream
-    width: 440px;
-    height: 440px;
-    bottom: -35%;
-    left: -8%;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(184, 223, 240, 0.6) 0%, rgba(184, 223, 240, 0.2) 45%, transparent 70%);
-    filter: blur(45px);
-    z-index: 0;
-    pointer-events: none;
-    animation: heroGlowBlue 7s ease-in-out infinite alternate;
-=======
     width: 480px;
     height: 480px;
     top: -25%;
@@ -670,40 +401,14 @@ header::before {
     z-index: 1;
     pointer-events: none;
     animation: heroGlowRed 7s ease-in-out infinite alternate;
->>>>>>> Stashed changes
 }
 
 @keyframes heroGlowRed {
     0% { transform: translate(0, 0) scale(1); }
-<<<<<<< Updated upstream
-    50% { transform: translate(-130px, 80px) scale(1.25); }
-    100% { transform: translate(-40px, 140px) scale(0.92); }
-}
-
-@keyframes heroGlowBlue {
-    0% { transform: translate(0, 0) scale(1); }
-    50% { transform: translate(140px, -70px) scale(1.22); }
-    100% { transform: translate(70px, -110px) scale(0.9); }
-}
-
-.hero > div {
-    max-width: 780px;
-    position: relative;
-    z-index: 2;
-}
-
-.hero h2 {
-    font-size: clamp(2.3rem, 6vw, 4.8rem);
-    color: #FFFFFF;
-    margin-bottom: 18px;
-    letter-spacing: -0.04em;
-    overflow-wrap: break-word;
-=======
     50% { transform: translate(-120px, 70px) scale(1.22); }
     100% { transform: translate(-30px, 120px) scale(0.95); }
 }
 
-/* Camera Viewfinder Top Metadata Strip */
 .hero-meta-top,
 .hero-meta-bottom {
     position: relative;
@@ -755,64 +460,10 @@ header::before {
     margin-bottom: 20px;
     letter-spacing: -0.04em;
     line-height: 0.98;
->>>>>>> Stashed changes
 }
 
 .hero p {
     font-size: clamp(1rem, 1.8vw, 1.2rem);
-<<<<<<< Updated upstream
-    color: var(--powder-blue);
-    font-weight: 500;
-    letter-spacing: 0.02em;
-    max-width: 560px;
-}
-
-/* SECTION HEADERS */
-.page-header {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 64px 4% 28px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    text-align: left;
-}
-
-body > .page-header {
-    margin: 24px auto 36px;
-    padding: 56px 5%;
-    border-radius: var(--radius-lg);
-    border: 1px solid var(--border-color);
-    background: 
-        radial-gradient(circle at 90% 20%, var(--poppy-glow) 0%, transparent 50%),
-        radial-gradient(circle at 15% 85%, var(--blue-glow) 0%, transparent 55%),
-        var(--surface-color);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-}
-
-.page-header h2 {
-    font-size: clamp(1.85rem, 4vw, 3rem);
-    margin-bottom: 6px;
-}
-
-.page-header p {
-    color: var(--powder-blue);
-    font-size: 0.85rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-}
-
-/* SELECTED WORKS BENTO GRID */
-.category-grid {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 4% 20px;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-=======
     color: rgba(255, 255, 255, 0.82);
     max-width: 560px;
     margin-bottom: 34px;
@@ -861,7 +512,6 @@ body > .page-header {
     max-width: 560px;
 }
 
-/* Top Banner on Subpages (Event, Portrait, Wildlife, Cinematic, Gear) */
 .subpage-banner {
     max-width: 1240px;
     margin: 26px auto 40px;
@@ -903,7 +553,6 @@ body > .page-header {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
->>>>>>> Stashed changes
 }
 
 .category-item {
@@ -911,27 +560,16 @@ body > .page-header {
     border-radius: var(--radius-lg);
     overflow: hidden;
     aspect-ratio: 16 / 10;
-<<<<<<< Updated upstream
-    background-color: var(--surface-color);
-    border: 1px solid var(--border-color);
-    box-shadow: var(--shadow-card);
-    transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-=======
     background-color: var(--surface-solid);
     border: 1px solid var(--border-color);
     box-shadow: var(--shadow-card);
     transition: border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
->>>>>>> Stashed changes
 }
 
 .category-item:hover {
     border-color: var(--poppy-red);
     transform: translateY(-4px);
-<<<<<<< Updated upstream
-    box-shadow: 0 18px 45px rgba(230, 25, 25, 0.3);
-=======
     box-shadow: 0 22px 50px rgba(230, 25, 25, 0.24);
->>>>>>> Stashed changes
 }
 
 .category-item a {
@@ -945,41 +583,22 @@ body > .page-header {
     content: "";
     position: absolute;
     inset: 0;
-<<<<<<< Updated upstream
-    background: 
-        linear-gradient(to top, rgba(9, 9, 11, 0.92) 0%, rgba(9, 9, 11, 0.2) 55%, transparent 100%),
-        radial-gradient(circle at 90% 10%, rgba(230, 25, 25, 0.35) 0%, transparent 45%);
-    transition: opacity 0.35s ease;
-=======
     background:
         linear-gradient(to top, rgba(7, 7, 9, 0.92) 0%, rgba(7, 7, 9, 0.22) 55%, rgba(7, 7, 9, 0.1) 100%),
         radial-gradient(circle at 90% 10%, rgba(230, 25, 25, 0.28) 0%, transparent 45%);
->>>>>>> Stashed changes
 }
 
 .category-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-<<<<<<< Updated upstream
-    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-=======
     transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
->>>>>>> Stashed changes
 }
 
 .category-item:hover img {
     transform: scale(1.06);
 }
 
-<<<<<<< Updated upstream
-.category-title {
-    position: absolute;
-    bottom: 22px;
-    left: 24px;
-    z-index: 2;
-    font-size: clamp(1.25rem, 2.3vw, 1.85rem);
-=======
 .category-index {
     position: absolute;
     top: 22px;
@@ -1011,50 +630,10 @@ body > .page-header {
 .category-title {
     font-family: var(--font-display);
     font-size: clamp(1.35rem, 2.3vw, 1.95rem);
->>>>>>> Stashed changes
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: -0.02em;
     color: #FFFFFF;
-<<<<<<< Updated upstream
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.category-title::before {
-    content: "";
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background-color: var(--powder-blue);
-    transition: background-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.category-item:hover .category-title::before {
-    background-color: var(--poppy-red);
-    box-shadow: 0 0 12px var(--poppy-red);
-}
-
-/* PRICING & FAQ BENTO GRIDS */
-.pricing-grid {
-    max-width: 1200px;
-    margin: 0 auto 24px;
-    padding: 0 4%;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 22px;
-}
-
-.pricing-card {
-    background-color: var(--surface-color);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-lg);
-    padding: 34px 30px;
-=======
 }
 
 .category-arrow {
@@ -1096,7 +675,6 @@ body > .page-header {
     border: 1px solid var(--border-color);
     border-radius: var(--radius-lg);
     padding: 36px 30px;
->>>>>>> Stashed changes
     display: flex;
     flex-direction: column;
     box-shadow: var(--shadow-card);
@@ -1105,55 +683,6 @@ body > .page-header {
 
 .pricing-card:hover {
     transform: translateY(-4px);
-<<<<<<< Updated upstream
-    border-color: var(--powder-blue);
-}
-
-.pricing-card:last-child,
-.pricing-card.featured {
-    background: 
-        radial-gradient(circle at 90% 10%, rgba(230, 25, 25, 0.5) 0%, transparent 55%),
-        radial-gradient(circle at 10% 90%, rgba(184, 223, 240, 0.25) 0%, transparent 55%),
-        var(--surface-color);
-    border: 1px solid rgba(230, 25, 25, 0.65);
-}
-
-.pricing-card h3 {
-    font-size: 0.9rem;
-    letter-spacing: 0.12em;
-    color: var(--powder-blue);
-    margin-bottom: 12px;
-}
-
-.pricing-price {
-    font-size: 2.5rem;
-    font-weight: 900;
-    letter-spacing: -0.04em;
-    color: var(--text-main);
-    margin-bottom: 14px;
-}
-
-.pricing-card p {
-    color: var(--text-muted);
-    font-size: 0.95rem;
-    line-height: 1.6;
-}
-
-.faq-section {
-    max-width: 1200px;
-    margin: 0 auto 80px;
-    padding: 0 4%;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 22px;
-}
-
-.faq-item {
-    padding: 32px;
-    background-color: var(--surface-alt);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-=======
     border-color: var(--border-strong);
 }
 
@@ -1261,23 +790,10 @@ body > .page-header {
     background-color: var(--surface-alt);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
->>>>>>> Stashed changes
     border: 1px solid var(--border-color);
     border-radius: var(--radius-lg);
 }
 
-<<<<<<< Updated upstream
-.faq-item h3,
-.faq-item h4 {
-    font-size: 1.05rem;
-    letter-spacing: 0.06em;
-    color: var(--powder-blue);
-    margin-bottom: 12px;
-}
-
-.faq-item p {
-    font-size: 0.95rem;
-=======
 .faq-item h4 {
     font-family: var(--font-mono);
     font-size: 0.86rem;
@@ -1288,28 +804,11 @@ body > .page-header {
 
 .faq-item p {
     font-size: 0.94rem;
->>>>>>> Stashed changes
     color: var(--text-muted);
     margin-bottom: 14px;
 }
 
 .faq-item ul {
-<<<<<<< Updated upstream
-    font-size: 0.95rem;
-    padding-left: 20px;
-    color: var(--text-muted);
-    line-height: 1.75;
-}
-
-.faq-item strong {
-    color: var(--text-main);
-}
-
-/* ABOUT SECTION */
-.about-section {
-    max-width: 1200px;
-    margin: 0 auto 80px;
-=======
     font-size: 0.92rem;
     padding-left: 18px;
     color: var(--text-muted);
@@ -1326,24 +825,10 @@ body > .page-header {
 .about-section {
     max-width: 1240px;
     margin: 0 auto 88px;
->>>>>>> Stashed changes
     padding: 0 4%;
 }
 
 .about-content {
-<<<<<<< Updated upstream
-    background: 
-        radial-gradient(circle at 95% 90%, rgba(184, 223, 240, 0.22) 0%, transparent 50%),
-        var(--surface-color);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-lg);
-    padding: 44px;
-    display: grid;
-    grid-template-columns: 320px 1fr;
-    gap: 44px;
-=======
     background:
         radial-gradient(circle at 95% 90%, rgba(184, 223, 240, 0.18) 0%, transparent 50%),
         var(--surface-glass);
@@ -1355,31 +840,22 @@ body > .page-header {
     display: grid;
     grid-template-columns: 330px 1fr;
     gap: 48px;
->>>>>>> Stashed changes
     align-items: center;
     box-shadow: var(--shadow-card);
 }
 
-<<<<<<< Updated upstream
-=======
 .about-image-wrap {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
->>>>>>> Stashed changes
 .about-image {
     border-radius: var(--radius-md);
     overflow: hidden;
     aspect-ratio: 3 / 4;
-<<<<<<< Updated upstream
-    border: 2px solid var(--powder-blue);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-=======
     border: 1px solid var(--border-strong);
     box-shadow: 0 14px 35px rgba(0, 0, 0, 0.55);
->>>>>>> Stashed changes
 }
 
 .about-image img {
@@ -1389,8 +865,6 @@ body > .page-header {
     object-position: top center;
 }
 
-<<<<<<< Updated upstream
-=======
 .about-caption {
     font-family: var(--font-mono);
     font-size: 0.7rem;
@@ -1401,117 +875,19 @@ body > .page-header {
     justify-content: space-between;
 }
 
->>>>>>> Stashed changes
 .about-text {
     display: flex;
     flex-direction: column;
 }
 
 .about-text h2 {
-<<<<<<< Updated upstream
-    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-    margin-bottom: 18px;
-=======
     font-size: clamp(2rem, 3.8vw, 2.9rem);
     margin: 10px 0 20px;
->>>>>>> Stashed changes
 }
 
 .about-text p {
     color: var(--text-muted);
     font-size: 1.02rem;
-<<<<<<< Updated upstream
-    margin-bottom: 16px;
-}
-
-/* CONTACT SECTION */
-.contact-section {
-    max-width: 1200px;
-    margin: 0 auto 80px;
-    padding: 64px 5%;
-    border-radius: var(--radius-lg);
-    border: 1px solid var(--border-color);
-    background: 
-        radial-gradient(circle at 85% 20%, var(--poppy-glow) 0%, transparent 50%),
-        radial-gradient(circle at 15% 85%, var(--blue-glow) 0%, transparent 55%),
-        var(--surface-color);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    text-align: center;
-    box-shadow: var(--shadow-card);
-}
-
-.contact-header {
-    margin-bottom: 32px;
-}
-
-.contact-header h2 {
-    font-size: clamp(2rem, 4.5vw, 3.4rem);
-    margin-bottom: 10px;
-}
-
-.contact-header p {
-    color: var(--powder-blue);
-    font-size: 0.95rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-weight: 600;
-}
-
-.contact-container a[href^="mailto:"] {
-    display: inline-block;
-    font-size: clamp(1.1rem, 3vw, 2.2rem) !important;
-    font-weight: 800 !important;
-    color: var(--text-main) !important;
-    border-bottom: 3px solid var(--poppy-red) !important;
-    padding-bottom: 6px;
-    word-break: break-all;
-    transition: color 0.25s ease, border-color 0.25s ease;
-}
-
-.contact-container a[href^="mailto:"]:hover {
-    color: var(--powder-blue) !important;
-    border-color: var(--powder-blue) !important;
-}
-
-.social-link {
-    display: inline-flex;
-    align-items: center;
-    font-size: 0.85rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    padding: 12px 24px;
-    border-radius: var(--radius-pill);
-    background-color: var(--poppy-red);
-    color: #FFFFFF;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.social-link:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(230, 25, 25, 0.5);
-}
-
-.palette-bar {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-top: 36px;
-}
-
-.palette-swatch {
-    width: 44px;
-    height: 10px;
-    border-radius: var(--radius-pill);
-}
-
-/* SUBPAGES: PHOTO GALLERIES */
-.gallery-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 4% 80px;
-=======
     margin-bottom: 18px;
 }
 
@@ -1543,7 +919,7 @@ body > .page-header {
 }
 
 /* =========================================================
-   CONTACT SECTION
+   CONTACT SECTION (WHATSAPP CTA)
    ========================================================= */
 .contact-section {
     max-width: 1240px;
@@ -1613,14 +989,21 @@ body > .page-header {
     color: var(--powder-blue);
     margin-bottom: 30px;
 }
+
+.contact-socials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
 /* =========================================================
-   SUBPAGES: MASONRY PHOTO GALLERIES
+   SUBPAGES: MASONRY GALLERIES & DEAD-CENTER COPYRIGHT MARK
    ========================================================= */
 .gallery-container {
     max-width: 1240px;
     margin: 0 auto;
     padding: 0 4% 90px;
->>>>>>> Stashed changes
 }
 
 .photo-grid {
@@ -1629,23 +1012,24 @@ body > .page-header {
 }
 
 .photo-item {
+    position: relative;
     width: 100%;
     margin-bottom: 20px;
     break-inside: avoid;
     border-radius: var(--radius-md);
     overflow: hidden;
     border: 1px solid var(--border-color);
-<<<<<<< Updated upstream
-    background-color: var(--surface-color);
-    transition: border-color 0.3s ease;
-=======
     background-color: var(--surface-solid);
     cursor: zoom-in;
     user-select: none;
     -webkit-user-select: none;
     -webkit-touch-callout: none;
-    transition: border-color 0.3s ease, transform 0.3s ease;
->>>>>>> Stashed changes
+    transition: border-color 0.3s ease;
+}
+
+/* Prevents CSS column-count + transform from breaking click/tap targets */
+.photo-item.reveal {
+    transform: none !important;
 }
 
 .photo-item:hover {
@@ -1655,24 +1039,34 @@ body > .page-header {
 .photo-item img {
     width: 100%;
     height: auto;
-<<<<<<< Updated upstream
-    transition: transform 0.45s ease;
-=======
+    pointer-events: none;
     -webkit-user-drag: none;
     transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
->>>>>>> Stashed changes
 }
 
 .photo-item:hover img {
     transform: scale(1.03);
 }
 
-<<<<<<< Updated upstream
-/* SUBPAGES: CINEMATOGRAPHY VIDEO GRID & LIGHTBOX */
-.video-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-=======
+.photo-item::after {
+    content: "© JN.CR3";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 2.2vw, 1.8rem);
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.28);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+    z-index: 2;
+    cursor: zoom-in;
+}
+
 /* =========================================================
    FULL-SCREEN PHOTO & VIDEO LIGHTBOX MODAL
    ========================================================= */
@@ -1703,17 +1097,48 @@ body > .page-header {
     gap: 14px;
 }
 
-.lightbox-photo-wrap img {
+.lightbox-stage {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 90vw;
+    max-height: 78vh;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+
+.lightbox-stage img {
     max-width: 90vw;
     max-height: 78vh;
     width: auto;
     height: auto;
+    display: block;
     object-fit: contain;
     border-radius: var(--radius-md);
     border: 1px solid rgba(184, 223, 240, 0.24);
     box-shadow: 0 24px 70px rgba(0, 0, 0, 0.9);
-    user-select: none;
+    pointer-events: none;
     -webkit-user-drag: none;
+}
+
+.lightbox-stage::after {
+    content: "© JN.CR3";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 3.2vw, 2.6rem);
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.28);
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+    z-index: 2;
 }
 
 .lightbox-counter {
@@ -1776,11 +1201,12 @@ body > .page-header {
     color: #FFFFFF;
 }
 
-/* Cinematography Video Grid */
+/* =========================================================
+   SUBPAGES: CINEMATOGRAPHY VIDEO GRID
+   ========================================================= */
 .video-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
->>>>>>> Stashed changes
     gap: 24px;
 }
 
@@ -1790,11 +1216,7 @@ body > .page-header {
     border-radius: var(--radius-lg);
     overflow: hidden;
     border: 1px solid var(--border-color);
-<<<<<<< Updated upstream
-    background-color: var(--surface-color);
-=======
     background-color: var(--surface-solid);
->>>>>>> Stashed changes
     box-shadow: var(--shadow-card);
     cursor: pointer;
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
@@ -1803,50 +1225,42 @@ body > .page-header {
 .video-item:hover {
     transform: translateY(-4px);
     border-color: var(--poppy-red);
-<<<<<<< Updated upstream
-    box-shadow: 0 18px 45px rgba(230, 25, 25, 0.28);
-=======
     box-shadow: 0 20px 50px rgba(230, 25, 25, 0.28);
->>>>>>> Stashed changes
 }
 
 .video-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-<<<<<<< Updated upstream
-    filter: brightness(0.8);
-    transition: transform 0.5s ease, filter 0.35s ease;
-=======
     filter: brightness(0.76);
     transition: transform 0.55s ease, filter 0.35s ease;
->>>>>>> Stashed changes
 }
 
 .video-item:hover img {
     transform: scale(1.05);
-<<<<<<< Updated upstream
-    filter: brightness(0.95);
-=======
     filter: brightness(0.92);
 }
 
 .video-label {
     position: absolute;
-    bottom: 18px;
-    left: 20px;
+    bottom: 16px;
+    left: 16px;
+    right: auto;
+    max-width: calc(100% - 32px);
     z-index: 2;
     font-family: var(--font-mono);
-    font-size: 0.74rem;
-    letter-spacing: 0.12em;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
     padding: 6px 14px;
     border-radius: var(--radius-pill);
-    background: rgba(7, 7, 9, 0.72);
+    background: rgba(7, 7, 9, 0.78);
     backdrop-filter: blur(8px);
     border: 1px solid rgba(184, 223, 240, 0.25);
     color: #FFFFFF;
->>>>>>> Stashed changes
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .play-icon {
@@ -1859,20 +1273,12 @@ body > .page-header {
     border-radius: 50%;
     background-color: var(--poppy-red);
     color: #FFFFFF;
-<<<<<<< Updated upstream
-    font-size: 1.5rem;
-=======
     font-size: 1.4rem;
->>>>>>> Stashed changes
     display: flex;
     align-items: center;
     justify-content: center;
     padding-left: 4px;
-<<<<<<< Updated upstream
-    box-shadow: 0 10px 30px rgba(230, 25, 25, 0.6);
-=======
     box-shadow: 0 12px 32px rgba(230, 25, 25, 0.6);
->>>>>>> Stashed changes
     transition: transform 0.3s ease, background-color 0.3s ease;
     pointer-events: none;
 }
@@ -1882,39 +1288,13 @@ body > .page-header {
     background-color: #ff2626;
 }
 
-<<<<<<< Updated upstream
-.lightbox {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: 3000;
-    background: rgba(7, 7, 9, 0.9);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
-}
-
-.lightbox.active {
-    display: flex;
-}
-
-.video-wrapper {
-    width: min(1000px, 92vw);
-=======
 .video-wrapper {
     width: min(1040px, 92vw);
->>>>>>> Stashed changes
     aspect-ratio: 16 / 9;
     border-radius: var(--radius-lg);
     overflow: hidden;
     border: 1px solid var(--powder-blue);
-<<<<<<< Updated upstream
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
-=======
     box-shadow: 0 24px 70px rgba(0, 0, 0, 0.9);
->>>>>>> Stashed changes
     background: #000000;
 }
 
@@ -1924,36 +1304,6 @@ body > .page-header {
     display: block;
 }
 
-<<<<<<< Updated upstream
-.close-btn {
-    position: absolute;
-    top: 24px;
-    right: 32px;
-    font-size: 2.8rem;
-    line-height: 1;
-    color: var(--powder-blue);
-    cursor: pointer;
-    transition: color 0.25s ease, transform 0.25s ease;
-}
-
-.close-btn:hover {
-    color: var(--poppy-red);
-    transform: scale(1.1);
-}
-
-/* SUBPAGES: GEAR PAGE */
-.gear-category {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 4% 50px;
-}
-
-.gear-section-title {
-    font-size: 1.5rem;
-    color: var(--powder-blue);
-    margin-bottom: 24px;
-    padding-bottom: 10px;
-=======
 /* =========================================================
    SUBPAGES: GEAR SHOWCASE
    ========================================================= */
@@ -1970,22 +1320,12 @@ body > .page-header {
     color: var(--powder-blue);
     margin-bottom: 24px;
     padding-bottom: 12px;
->>>>>>> Stashed changes
     border-bottom: 1px solid var(--border-color);
 }
 
 .gear-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-<<<<<<< Updated upstream
-    gap: 22px;
-}
-
-.gear-card {
-    background-color: var(--surface-color);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-=======
     gap: 24px;
 }
 
@@ -1993,7 +1333,6 @@ body > .page-header {
     background-color: var(--surface-glass);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
->>>>>>> Stashed changes
     border: 1px solid var(--border-color);
     border-radius: var(--radius-lg);
     overflow: hidden;
@@ -2009,11 +1348,7 @@ body > .page-header {
 .gear-image {
     width: 100%;
     aspect-ratio: 4 / 3;
-<<<<<<< Updated upstream
-    background-color: #FFFFFF;
-=======
     background-color: #F4F6F8;
->>>>>>> Stashed changes
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2032,14 +1367,6 @@ body > .page-header {
 }
 
 .gear-brand {
-<<<<<<< Updated upstream
-    font-size: 0.72rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--poppy-red);
-    margin-bottom: 6px;
-=======
     font-family: var(--font-mono);
     font-size: 0.7rem;
     font-weight: 700;
@@ -2047,44 +1374,11 @@ body > .page-header {
     letter-spacing: 0.14em;
     color: var(--poppy-red);
     margin-bottom: 8px;
->>>>>>> Stashed changes
 }
 
 .gear-name {
     font-size: 1.15rem;
     margin-bottom: 10px;
-<<<<<<< Updated upstream
-    color: var(--text-main);
-}
-
-.gear-desc {
-    font-size: 0.92rem;
-    color: var(--text-muted);
-}
-
-/* FOOTER */
-footer {
-    text-align: center;
-    padding: 36px 4%;
-    border-top: 1px solid var(--border-color);
-    color: var(--text-muted);
-    font-size: 0.82rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-}
-
-/* =========================================================
-   MOBILE & TABLET BREAKPOINT (920px LOCKS MOBILE LAYOUT)
-   ========================================================= */
-@media (max-width: 920px) {
-    /* Animated Plasma Mesh on Mobile Body Background */
-    body {
-        background-image: 
-            radial-gradient(var(--grid-dot) 1px, transparent 1px),
-            radial-gradient(circle at 85% 15%, rgba(230, 25, 25, 0.65) 0%, transparent 45%),
-            radial-gradient(circle at 15% 50%, rgba(184, 223, 240, 0.45) 0%, transparent 50%),
-            radial-gradient(circle at 80% 85%, rgba(230, 25, 25, 0.55) 0%, transparent 45%);
-=======
     color: #FFFFFF;
 }
 
@@ -2124,46 +1418,24 @@ footer {
             radial-gradient(circle at 85% 15%, rgba(230, 25, 25, 0.58) 0%, transparent 45%),
             radial-gradient(circle at 15% 52%, rgba(184, 223, 240, 0.38) 0%, transparent 50%),
             radial-gradient(circle at 80% 88%, rgba(230, 25, 25, 0.48) 0%, transparent 45%);
->>>>>>> Stashed changes
         background-size: 24px 24px, 220% 220%, 220% 220%, 220% 220%;
         animation: mobilePlasmaShift 6s ease-in-out infinite alternate;
     }
 
     @keyframes mobilePlasmaShift {
-<<<<<<< Updated upstream
-        0% {
-            background-position: 0 0, 0% 0%, 100% 50%, 0% 100%;
-        }
-        50% {
-            background-position: 0 0, 100% 40%, 0% 100%, 100% 10%;
-        }
-        100% {
-            background-position: 0 0, 30% 100%, 80% 0%, 40% 60%;
-        }
-    }
-
-    /* Supercharged Mobile Floating Glow Orbs (Contained within 100vw) */
-=======
         0% { background-position: 0 0, 0% 0%, 100% 50%, 0% 100%; }
         50% { background-position: 0 0, 100% 40%, 0% 100%, 100% 10%; }
         100% { background-position: 0 0, 30% 100%, 80% 0%, 40% 60%; }
     }
 
->>>>>>> Stashed changes
     body::before {
         width: 310px;
         height: 310px;
         top: 6%;
         right: -40px;
-<<<<<<< Updated upstream
-        background: radial-gradient(circle, rgba(230, 25, 25, 0.95) 0%, rgba(255, 65, 30, 0.55) 50%, transparent 75%);
-        filter: blur(38px);
-        animation: mobileOrbRed 4.5s ease-in-out infinite alternate;
-=======
         background: radial-gradient(circle, rgba(230, 25, 25, 0.92) 0%, rgba(255, 65, 30, 0.5) 50%, transparent 75%);
         filter: blur(42px);
         animation: mobileOrbRed 5s ease-in-out infinite alternate;
->>>>>>> Stashed changes
     }
 
     body::after {
@@ -2171,57 +1443,24 @@ footer {
         height: 310px;
         bottom: 8%;
         left: -40px;
-<<<<<<< Updated upstream
-        background: radial-gradient(circle, rgba(184, 223, 240, 0.85) 0%, rgba(110, 195, 240, 0.45) 50%, transparent 75%);
-        filter: blur(40px);
-        animation: mobileOrbBlue 5.5s ease-in-out infinite alternate;
-=======
         background: radial-gradient(circle, rgba(184, 223, 240, 0.8) 0%, rgba(110, 195, 240, 0.42) 50%, transparent 75%);
         filter: blur(44px);
         animation: mobileOrbBlue 6s ease-in-out infinite alternate;
->>>>>>> Stashed changes
     }
 
     @keyframes mobileOrbRed {
         0% { transform: translate3d(0, 0, 0) scale(1); }
-<<<<<<< Updated upstream
-        50% { transform: translate3d(-42vw, 28vh, 0) scale(1.25); }
-=======
         50% { transform: translate3d(-40vw, 28vh, 0) scale(1.22); }
->>>>>>> Stashed changes
         100% { transform: translate3d(-15vw, 55vh, 0) scale(0.95); }
     }
 
     @keyframes mobileOrbBlue {
         0% { transform: translate3d(0, 0, 0) scale(1); }
-<<<<<<< Updated upstream
-        50% { transform: translate3d(42vw, -30vh, 0) scale(1.22); }
-        100% { transform: translate3d(15vw, -55vh, 0) scale(0.95); }
-    }
-
-    /* Faster, brighter Hero Glow on Mobile */
-    .hero::before {
-        width: 300px;
-        height: 300px;
-        filter: blur(30px);
-        animation-duration: 3.8s;
-    }
-
-    .hero::after {
-        width: 280px;
-        height: 280px;
-        filter: blur(32px);
-        animation-duration: 4.5s;
-    }
-
-    /* Mobile Hamburger Menu (Replaces Horizontal Nav) */
-=======
         50% { transform: translate3d(40vw, -30vh, 0) scale(1.2); }
         100% { transform: translate3d(15vw, -55vh, 0) scale(0.95); }
     }
 
     /* Mobile Hamburger & Full-Height 100dvh Drawer */
->>>>>>> Stashed changes
     .hamburger {
         display: flex;
         flex-direction: column;
@@ -2236,26 +1475,17 @@ footer {
         height: 2px;
         background-color: var(--powder-blue);
         border-radius: 2px;
-<<<<<<< Updated upstream
-        transition: 0.3s;
-=======
->>>>>>> Stashed changes
     }
 
     .menu-overlay {
         display: block;
         position: fixed;
         inset: 0;
-<<<<<<< Updated upstream
-        background: rgba(0, 0, 0, 0.72);
-        backdrop-filter: blur(4px);
-=======
         width: 100vw;
         height: 100dvh;
         min-height: 100vh;
         background: rgba(0, 0, 0, 0.76);
         backdrop-filter: blur(5px);
->>>>>>> Stashed changes
         z-index: 1500;
         opacity: 0;
         visibility: hidden;
@@ -2271,19 +1501,6 @@ footer {
         position: fixed;
         top: 0;
         right: 0;
-<<<<<<< Updated upstream
-        width: min(300px, 82vw);
-        height: 100vh;
-        background: 
-            radial-gradient(circle at 90% 10%, var(--poppy-glow) 0%, transparent 50%),
-            #121216;
-        border-left: 1px solid var(--border-color);
-        flex-direction: column;
-        justify-content: center;
-        align-items: flex-start;
-        padding: 40px 30px;
-        gap: 30px;
-=======
         bottom: 0;
         width: min(300px, 82vw);
         height: 100dvh;
@@ -2298,7 +1515,6 @@ footer {
         padding: 88px 30px 40px;
         gap: 24px;
         overflow-y: auto;
->>>>>>> Stashed changes
         z-index: 2000;
         transform: translateX(100%);
         visibility: hidden;
@@ -2330,15 +1546,6 @@ footer {
     }
 
     .nav-links a {
-<<<<<<< Updated upstream
-        font-size: 1.35rem;
-        font-weight: 800;
-        color: var(--text-main);
-        padding: 6px 0;
-    }
-
-    /* Single-Column Mobile Stacking */
-=======
         font-family: var(--font-display);
         font-size: 1.4rem;
         font-weight: 800;
@@ -2346,25 +1553,8 @@ footer {
         padding: 6px 0;
     }
 
-    /* Single-Column Responsive Stacking */
->>>>>>> Stashed changes
-    .category-grid,
-    .pricing-grid,
-    .faq-section,
-    .video-grid,
-    .about-content {
-        grid-template-columns: 1fr !important;
-    }
-
-<<<<<<< Updated upstream
-    .about-content {
-        padding: 28px 22px;
-        gap: 24px;
-    }
-
-    .about-image {
-=======
-   .hero {
+    /* Full-Screen Mobile Hero Box + Scroll Cue */
+    .hero {
         margin: 8px 4% 40px;
         padding: 30px 22px 26px;
         min-height: calc(100vh - 98px);
@@ -2403,6 +1593,15 @@ footer {
         50% { transform: translateY(4px); opacity: 1; }
     }
 
+    /* Single-Column Responsive Stacking */
+    .category-grid,
+    .pricing-grid,
+    .faq-section,
+    .video-grid,
+    .about-content {
+        grid-template-columns: 1fr !important;
+    }
+
     .subpage-banner {
         margin: 16px 4% 28px;
         padding: 40px 22px;
@@ -2418,19 +1617,15 @@ footer {
     }
 
     .about-image-wrap {
->>>>>>> Stashed changes
         max-width: 320px;
         margin: 0 auto;
         width: 100%;
     }
 
-<<<<<<< Updated upstream
-=======
     .contact-card {
         padding: 48px 20px;
     }
 
->>>>>>> Stashed changes
     .photo-grid {
         column-count: 1;
     }
@@ -2438,25 +1633,6 @@ footer {
     .play-icon {
         width: 56px;
         height: 56px;
-<<<<<<< Updated upstream
-        font-size: 1.2rem;
-    }
-
-    .hero {
-        margin: 16px 4%;
-        padding: 56px 22px;
-    }
-
-    .page-header {
-        padding: 48px 4% 22px;
-    }
-
-    .contact-section {
-        margin: 0 4% 60px;
-        padding: 44px 20px;
-    }
-}
-=======
         font-size: 1.15rem;
     }
 
@@ -2474,90 +1650,3 @@ footer {
         text-align: center;
     }
 }
-
-/* =========================================================
-   FIX: GALLERY CLICK TARGET + DEAD-CENTER COPYRIGHT WATERMARK
-   ========================================================= */
-.photo-item {
-    position: relative;
-    cursor: zoom-in;
-    user-select: none;
-    -webkit-user-select: none;
-    -webkit-touch-callout: none;
-}
-
-/* Prevents CSS column-count + transform from breaking clicks on gallery items */
-.photo-item.reveal {
-    transform: none !important;
-}
-
-.photo-item img {
-    pointer-events: none;
-    -webkit-user-drag: none;
-}
-
-/* Dead-center watermark on gallery grid photos */
-.photo-item::after {
-    content: "© JN.CR3";
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    font-family: var(--font-display);
-    font-size: clamp(1.1rem, 2.2vw, 1.8rem);
-    font-weight: 800;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.28);
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
-    z-index: 2;
-    cursor: zoom-in;
-}
-
-/* Dead-center watermark on the enlarged full-screen lightbox photo */
-.lightbox-stage {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    max-width: 90vw;
-    max-height: 78vh;
-    user-select: none;
-    -webkit-user-select: none;
-    -webkit-touch-callout: none;
-}
-
-.lightbox-stage img {
-    max-width: 90vw;
-    max-height: 78vh;
-    width: auto;
-    height: auto;
-    display: block;
-    object-fit: contain;
-    border-radius: var(--radius-md);
-    border: 1px solid rgba(184, 223, 240, 0.24);
-    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.9);
-    pointer-events: none;
-    -webkit-user-drag: none;
-}
-
-.lightbox-stage::after {
-    content: "© JN.CR3";
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    font-family: var(--font-display);
-    font-size: clamp(1.4rem, 3.2vw, 2.6rem);
-    font-weight: 800;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.28);
-    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
-    z-index: 2;
-}
->>>>>>> Stashed changes
